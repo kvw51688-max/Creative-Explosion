@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* 如果你用到 forms/typography 等插件，这里再写：
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+*/
